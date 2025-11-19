@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: unbeatable-aarohi-9513b0db9f-srv
+spec:
+  selector:
+    app: unbeatable-aarohi-9513b0db9f
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
